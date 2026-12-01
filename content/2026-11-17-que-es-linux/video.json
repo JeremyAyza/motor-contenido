@@ -1,0 +1,254 @@
+{
+  "$schema": "../../schemas/video.schema.json",
+  "format": "largo",
+  "topic": "Qué es Linux: un kernel que las distribuciones empaquetan, y sus siete conceptos, hasta servidores, Docker y la nube",
+  "world": "Holograma verde sobre una grilla en perspectiva: un cubo de alambre que late es el kernel, y a su alrededor se suman las piezas del sistema hasta armar el modelo mental.",
+  "meter": {
+    "label": "Conceptos",
+    "from": "0/7",
+    "to": "7/7"
+  },
+  "cover": {
+    "scene": "kernel",
+    "at": 3
+  },
+  "target": 147,
+  "hooks": [
+    {
+      "said": "¿Qué es Linux, exactamente?",
+      "onScreen": "Exactamente, ¿qué es Linux?",
+      "formula": 16
+    },
+    {
+      "said": "Linux, en rigor, no es un sistema operativo.",
+      "onScreen": "Linux no es un sistema operativo",
+      "formula": 22
+    },
+    {
+      "said": "No necesitas memorizar cien comandos para entender Linux.",
+      "onScreen": "Linux sin memorizar comandos",
+      "formula": 20
+    }
+  ],
+  "scenes": [
+    {
+      "id": "gancho",
+      "say": "¿Qué es Linux, exactamente? Está detrás de casi todo internet, de cada teléfono Android y de casi todos los servidores en la nube.",
+      "see": "Desde el cuadro 1, el cubo de alambre verde gira en el centro sobre la grilla en perspectiva, con un núcleo que late. Encima, el pingüino de Linux chico y el rótulo '¿Qué es Linux, exactamente?' en mono con brillo. En 'internet' un globo de alambre aparece arriba a la izquierda con la etiqueta 'INTERNET' y una línea al cubo; en 'Android' un teléfono de alambre con el robot de Android a la derecha; en 'servidores' un rack de alambre abajo a la izquierda, cada uno con su línea al cubo.",
+      "resource": "anatomia",
+      "intent": "Que Linux está en todas partes: internet, Android y la nube corren sobre él.",
+      "metaphor": "Un núcleo de luz del que cuelgan internet, los teléfonos y los servidores.",
+      "alternatives": [
+        "Un mapa del mundo con puntos verdes donde corre Linux",
+        "Un pingüino gigante sosteniendo tres pantallas"
+      ],
+      "motion": "El cubo gira despacio desde el cuadro 1; el rótulo se tipea; el globo, el teléfono y el rack entran con resorte uno por uno y sus líneas se dibujan hacia el cubo."
+    },
+    {
+      "id": "versiones",
+      "say": "Y existe en cientos de versiones: Ubuntu, Debian, Fedora, Arch, Kali.",
+      "see": "La cámara se aleja; el cubo se multiplica en una lluvia de pixeles verdes y blancos que llena el cuadro. Arriba, 'CIENTOS DE VERSIONES' en mono grande. Con cada nombre cae una ficha con el logo oficial y su nombre debajo: Ubuntu, Debian, Fedora, Arch y Kali, en fila.",
+      "resource": "escala",
+      "intent": "Que no hay un solo Linux: hay cientos de versiones con nombres propios.",
+      "metaphor": "Una lluvia de cubos donde cada uno es una versión.",
+      "alternatives": [
+        "Un árbol genealógico de distribuciones",
+        "Una estantería con cajas de software"
+      ],
+      "motion": "Los pixeles brotan del cubo y se dispersan; las fichas caen una por una con un sello al ritmo de cada nombre."
+    },
+    {
+      "id": "origen",
+      "say": "Todo empezó en 1991, con un estudiante frustrado en Finlandia. Quería Unix, el sistema de las computadoras serias, pero costaba demasiado. Así que escribió el suyo y lo regaló. Se llamaba Linus Torvalds.",
+      "see": "Un '1991' enorme arriba y, debajo, una línea de tiempo con 1969, 1991, 2008, 2013 y Hoy, con iconos chicos; el punto de 1991 se enciende. En 'Unix' el año cambia a 'UNIX' y sube un gabinete de mainframe de alambre. En 'costaba demasiado' una etiqueta de precio con '$$$' cuelga del gabinete. En 'escribió el suyo' entra una PC retro de los 80 verde fósforo, con un cursor que escribe en su pantalla. En 'Linus Torvalds' una tarjeta con su foto y debajo 'LINUS TORVALDS_' tipeado.",
+      "resource": "linea-de-tiempo",
+      "intent": "Que Linux nació en 1991 como una alternativa gratis a Unix, hecha por Linus Torvalds.",
+      "metaphor": "Una línea de tiempo que se detiene en 1991 y muestra la computadora donde nació.",
+      "alternatives": [
+        "Un diario de 1991 con el anuncio",
+        "Una caja de Unix con un precio enorme junto a un disquete gratis"
+      ],
+      "motion": "El año cae con peso; el punto viaja por la línea; el gabinete sube del piso; la PC entra desde abajo con resorte; la tarjeta gira y el nombre se tipea letra por letra."
+    },
+    {
+      "id": "kernel",
+      "say": "¿Y por qué tantas versiones? Porque Linux, en rigor, es un kernel: el núcleo de un sistema operativo. Maneja la memoria, corre los procesos, controla el hardware y deja que las apps hablen con tu computadora. Es el puente entre el software y el hardware.",
+      "see": "Vuelve el cubo, ahora enorme al centro, y el avatar aparece abajo a la izquierda. Arriba se enciende el HUD de capítulos (KERNEL, DISTRO, ARCHIVOS, SHELL, PERMISOS, PROCESOS, PAQUETES) con KERNEL activo. En 'kernel' el título 'KERNEL' y debajo 'EL NÚCLEO DEL SISTEMA OPERATIVO'. En 'memoria', 'procesos' y 'hardware' se encienden rótulos alrededor del cubo. En 'apps' aparecen arriba cuatro fichas de apps de alambre conectadas al cubo; en 'hardware', abajo, un chip de alambre. En 'puente' se ilumina la línea app → cubo → chip.",
+      "resource": "anatomia",
+      "intent": "Que Linux es el kernel: el núcleo que conecta las apps con el hardware.",
+      "metaphor": "Un núcleo de luz en el medio de un puente entre las apps y el chip.",
+      "alternatives": [
+        "Un traductor entre dos personas que no hablan el mismo idioma",
+        "El motor dentro de un auto"
+      ],
+      "motion": "El cubo crece al centro con resorte; el HUD se desliza desde arriba; los rótulos se encienden con un pulso; las apps caen y sus líneas bajan al cubo; un pulso de luz recorre el puente de arriba abajo."
+    },
+    {
+      "id": "distros",
+      "say": "Pero un kernel solo no es un sistema completo. Le faltan herramientas, librerías y apps. Ahí entran las distribuciones: Ubuntu, Debian, Fedora y Arch usan el mismo kernel, pero cada una lo empaqueta con otro software y otra filosofía.",
+      "see": "El HUD pasa a DISTRO. Arriba 'UN KERNEL SOLO NO ES UN SO'. En 'herramientas', 'librerías' y 'apps' tres placas de alambre caen y se apilan sobre el cubo, rotuladas. En 'distribuciones' el título cambia a 'DISTRO = KERNEL + HERRAMIENTAS + LIBRERÍAS + APPS'. En 'Ubuntu, Debian, Fedora y Arch' la pila se copia en cuatro cajas de alambre con trazo discontinuo, cada una con su logo; en 'el mismo kernel' sus cuatro cubos laten a la vez y aparece la etiqueta 'MISMO KERNEL'.",
+      "resource": "capas",
+      "intent": "Que una distribución es el kernel más herramientas, librerías y apps, y que todas comparten el mismo kernel.",
+      "metaphor": "El mismo núcleo dentro de cuatro cajas distintas.",
+      "alternatives": [
+        "El mismo motor en cuatro modelos de auto",
+        "Una receta base con cuatro presentaciones"
+      ],
+      "motion": "Las placas caen con peso una sobre otra; la ecuación se arma término por término; la pila se clona hacia los lados; los cuatro núcleos laten juntos."
+    },
+    {
+      "id": "archivos",
+      "say": "Ahora, cómo funciona por dentro. Primero, los archivos. En Windows tienes unidades como C y D; en Linux todo cuelga de una sola raíz, la barra. En home están tus archivos, en etc la configuración, en var los registros y datos de las apps, y en bin los comandos esenciales.",
+      "see": "El HUD pasa a ARCHIVOS y el medidor sube. En 'Windows' aparecen tres discos de alambre rotulados 'C:\\', 'D:\\' y 'E:\\' en una franja arriba. En 'una sola raíz' los discos se apagan y cae una placa raíz con '/' enorme; de ella bajan ramas a placas chicas: home, etc, var, bin, usr, dev, boot. En 'home', 'etc', 'var' y 'bin' cada placa se enciende cuando se nombra, con su descripción corta al lado: tus archivos, configuración, registros, comandos.",
+      "resource": "anatomia",
+      "intent": "Que en Linux no hay unidades: todo vive en un solo árbol que nace en la raíz '/'.",
+      "metaphor": "Un árbol de placas que cuelga de una sola raíz.",
+      "alternatives": [
+        "Un edificio con una sola entrada",
+        "Un organigrama con un jefe arriba"
+      ],
+      "motion": "Los discos se apagan y bajan; la raíz cae con un sello; las ramas se dibujan hacia abajo; cada carpeta se enciende con la voz."
+    },
+    {
+      "id": "terminal",
+      "say": "Después, la terminal. Escribes comandos en un shell, como Bash o Zsh. pwd te dice dónde estás, ls lista los archivos, cd cambia de carpeta, mkdir crea una y rm borra. Ojo: no hay papelera.",
+      "see": "El HUD pasa a SHELL. Arriba, una ventana de terminal oscura 'bash · linus@ubuntu', rotulada 'Ejemplo ilustrativo'; abajo, el árbol de carpetas sigue ahí, más chico. Con cada comando una línea se tipea y el árbol reacciona: 'pwd' → '/home/linus' y se resalta home; 'ls' → 'Documentos Descargas deploy.sh notas.txt' y aparecen esas placas; 'cd Documentos' → la placa se resalta; 'mkdir proyectos' → una placa nueva crece; 'rm viejo.txt' → una placa se apaga y cae. En 'no hay papelera' un sello 'SIN PAPELERA' en el acento.",
+      "resource": "proceso",
+      "intent": "Que en la terminal se maneja todo con comandos cortos, y que rm borra para siempre.",
+      "metaphor": "Una terminal que mueve el árbol de carpetas en vivo.",
+      "alternatives": [
+        "Un control remoto con cinco botones",
+        "Un chofer que obedece direcciones"
+      ],
+      "motion": "Cada comando se tipea con cursor; el árbol responde con un pulso en la carpeta; la placa nueva crece desde 0; la borrada se apaga y cae; el sello golpea."
+    },
+    {
+      "id": "permisos",
+      "say": "Luego, los permisos. Cada archivo decide quién puede leerlo, escribirlo o ejecutarlo. chmod los cambia, y sudo te deja correr comandos como administrador. Así ninguna app tiene acceso libre a todo tu sistema.",
+      "see": "El HUD pasa a PERMISOS. Arriba, enorme, '-rw-r--r--' en mono, y debajo DUEÑO, GRUPO y OTROS; en 'leerlo', 'escribirlo' y 'ejecutarlo' se encienden r, w y x. En 'chmod' una terminal: 'chmod +x deploy.sh' y '-rwxr-xr-x' (las x se encienden). En 'sudo' 'sudo whoami' → 'root' y un sello 'ROOT' en el acento. En 'ninguna app' una placa '/etc/shadow' con una reja roja y 'Permiso denegado'.",
+      "resource": "captura-anotada",
+      "intent": "Que cada archivo tiene permisos de leer, escribir y ejecutar, y que sudo da poder de administrador.",
+      "metaphor": "Una cerradura con tres llaves (r, w, x) por cada archivo.",
+      "alternatives": [
+        "Un portero que revisa credenciales",
+        "Una caja fuerte con niveles de acceso"
+      ],
+      "motion": "La cadena de permisos se tipea; las letras se encienden una por una; el sello ROOT golpea; la reja roja baja de golpe sobre la placa."
+    },
+    {
+      "id": "procesos",
+      "say": "Ahora, los procesos. Cada app que corre es un proceso. ps los lista, top muestra cuánta CPU y memoria usan, y kill los detiene. Los servicios de fondo los maneja systemd, con systemctl: un servidor web como nginx, o SSH.",
+      "see": "El HUD pasa a PROCESOS. Sobre la grilla, una fila de cubos chicos, uno por proceso, con su nombre: systemd, sshd, nginx, bash, firefox, python3. En 'ps' una terminal con la tabla PID, COMANDO, %CPU, %MEM (Ejemplo ilustrativo). En 'top' los cubos crecen en barras según su CPU y python3 se dispara. En 'kill' 'kill 2041' tacha la fila de python3 y su barra cae. En 'systemd' una placa 'PID 1' con líneas a los servicios; en 'nginx' 'systemctl status nginx' → 'active (running)' en verde.",
+      "resource": "datos",
+      "intent": "Que cada app es un proceso que puedes ver, medir y detener, y que systemd maneja los servicios.",
+      "metaphor": "Una fila de cubos que crecen como barras de CPU.",
+      "alternatives": [
+        "Una cocina con cocineros trabajando",
+        "Un tablero de control de una planta"
+      ],
+      "motion": "Los cubos entran en cadena; las barras crecen con resorte; la línea se tacha y la barra cae; PID 1 se enciende y sus líneas viajan a los servicios."
+    },
+    {
+      "id": "paquetes",
+      "say": "¿Y cómo se instala software? En Ubuntu y Debian, con apt; en Fedora, con dnf; y en Arch, con pacman. Estos gestores bajan los programas, resuelven sus dependencias y mantienen todo al día.",
+      "see": "El HUD pasa a PAQUETES. Tres cajas de alambre en fila con su logo: Ubuntu, Fedora y Arch. Debajo de cada una, su comando en una ficha: 'apt install nginx', 'dnf install nginx', 'pacman -S nginx', que se tipea cuando se nombra. En 'bajan' aparece arriba una plataforma 'REPOSITORIO' y bajan paquetes por tres líneas a las cajas. En 'dependencias' cada paquete arrastra dos más chicos. En 'al día' un sello 'TODO AL DÍA'.",
+      "resource": "comparacion",
+      "intent": "Que cada familia de distribuciones instala con su gestor de paquetes: apt, dnf o pacman.",
+      "metaphor": "Un repositorio que manda paquetes a tres cajas por tubos.",
+      "alternatives": [
+        "Tres tiendas de apps una al lado de otra",
+        "Un camión de reparto con paradas"
+      ],
+      "motion": "Las cajas suben del piso; los comandos se tipean; los paquetes bajan por las líneas y entran con un pop; el sello golpea."
+    },
+    {
+      "id": "servidores",
+      "say": "Y aquí es donde Linux de verdad importa: los servidores. La mayor parte de la nube corre en Linux: servidores web, bases de datos, contenedores. Los contenedores de Docker comparten el kernel del equipo en vez de traer su propio sistema operativo, y por eso son livianos. Linux también es la base de Kubernetes, de la nube y del DevOps moderno.",
+      "see": "'SERVIDORES' enorme arriba con los logos de AWS, Google Cloud y Azure en una ficha. La cámara baja sobre una ciudad de racks de alambre en la grilla. En 'servidores web' y 'bases de datos' dos fichas: WEB con nginx y BASE DE DATOS con Postgres, y la franja 'TOP500: 500 DE 500 SUPERCOMPUTADORAS USAN LINUX'. En 'Docker' una plataforma con el logo de Docker y contenedores encima (Python, Node); en 'comparten el kernel' todos se conectan a un solo cubo debajo, y una terminal: 'docker run ubuntu uname -s' → 'Linux'. En 'livianos' los contenedores se encogen. En 'Kubernetes' su timón aparece arriba y une las plataformas.",
+      "resource": "escala",
+      "intent": "Que la nube corre en Linux, y que Docker es liviano porque comparte el kernel del equipo.",
+      "metaphor": "Una ciudad de servidores con el mismo núcleo bajo todos los contenedores.",
+      "alternatives": [
+        "Un barco portacontenedores sobre un solo casco",
+        "Un edificio de departamentos con una sola instalación eléctrica"
+      ],
+      "motion": "El título cae con peso; la cámara baja sobre la ciudad; las fichas se sellan; los contenedores bajan a la plataforma; las líneas al cubo se encienden juntas; el timón gira al entrar."
+    },
+    {
+      "id": "modelo",
+      "say": "Entonces, el modelo mental. El kernel maneja el hardware. La distribución lo empaqueta con herramientas. El shell te deja hablar con el sistema. Los archivos ordenan tus datos, los permisos controlan el acceso, los procesos corren tus apps y los gestores de paquetes las instalan.",
+      "see": "'EL MODELO MENTAL' arriba. El cubo vuelve al centro, solo. Con cada concepto aparece su pieza alrededor y se enciende su pestaña en el HUD, que avanza de KERNEL a PAQUETES: abajo el chip (HARDWARE), arriba la pila (DISTRO), a la derecha la ficha '>_' (SHELL), abajo a la derecha el árbol (ARCHIVOS), abajo el candado (PERMISOS), a la izquierda las barras (PROCESOS) y arriba a la izquierda la caja (PAQUETES). Cada pieza se une al cubo con una línea.",
+      "resource": "anatomia",
+      "intent": "Que los siete conceptos forman un solo sistema alrededor del kernel.",
+      "metaphor": "El núcleo con sus siete piezas orbitando y conectadas.",
+      "alternatives": [
+        "Un mapa de metro con siete estaciones",
+        "Una mano con siete dedos que sostienen el cubo"
+      ],
+      "motion": "Cada pieza entra con resorte desde su lado, al ritmo de la voz; su línea se dibuja al cubo; la pestaña del HUD avanza; al final todas laten juntas."
+    },
+    {
+      "id": "cierre",
+      "say": "No necesitas memorizar cientos de comandos para entender Linux. Necesitas estos siete conceptos: con ellos, desde un VPS hasta Docker y la nube empiezan a tener sentido. Mándaselo a ese amigo que todavía le tiene miedo a la terminal.",
+      "see": "Una nube de comandos (sed, kill, mkdir, chmod, grep, awk, cd, top) flota alrededor del modelo; en 'no necesitas' se dispersa hacia afuera. En 'siete conceptos' el título '7 CONCEPTOS' y el modelo late. En 'VPS' entra la PC retro verde y, sobre ella, fichas 'VPS', 'DOCKER' y 'LA NUBE' en fila; en su pantalla, el modelo mental en miniatura. En 'Mándaselo' aparece una tarjeta del acento con el ícono de enviar y 'Mándaselo a quien le teme a la terminal'.",
+      "resource": "artefacto",
+      "intent": "Que no hace falta memorizar comandos: con siete conceptos ya se entiende todo, y que vale la pena mandárselo a alguien.",
+      "metaphor": "Una nube de comandos que se dispersa y deja el modelo limpio en la pantalla de una PC.",
+      "alternatives": [
+        "Un manual gigante que se cierra y deja una tarjeta",
+        "Un muro de comandos que se cae"
+      ],
+      "motion": "Los comandos salen volando del centro; el título se sella; la PC sube del piso con resorte; las fichas se encienden una por una; la tarjeta del CTA entra con resorte y el ícono de enviar despega."
+    }
+  ],
+  "caption": "Linux, en rigor, no es un sistema operativo: es un kernel.\n\nPor eso existen cientos de versiones. Ubuntu, Debian, Fedora y Arch usan el mismo kernel y cada una lo empaqueta con sus herramientas.\n\nCon 7 conceptos ya lo entiendes:\n\n1. Kernel: maneja la memoria, los procesos y el hardware.\n2. Distribución: el kernel más herramientas, librerías y apps.\n3. Archivos: todo cuelga de una sola raíz, /.\n4. Shell: pwd, ls, cd, mkdir y rm (sin papelera).\n5. Permisos: leer, escribir y ejecutar; chmod y sudo.\n6. Procesos: ps, top, kill y systemd.\n7. Paquetes: apt, dnf o pacman.\n\nCon eso, un VPS, Docker y la nube empiezan a tener sentido.\n\nMándaselo a ese amigo que todavía le tiene miedo a la terminal.\n\nFoto de Linus Torvalds: Krd, CC BY-SA 4.0, vía Wikimedia Commons.\n\n#linux #terminal #programacion #devops #desarrolladores",
+  "art": {
+    "direction": "terminal",
+    "dealt": [
+      "terminal"
+    ],
+    "reason": "Réplica parecida: no corre la baraja y se toma la dirección más cercana a Rick. Su video entero es un holograma verde de terminal sobre una grilla, con comandos que se tipean y objetos de alambre.",
+    "borrowed": [
+      "titular-gigante",
+      "capa-por-capa"
+    ],
+    "palette": {
+      "bg": "#030806",
+      "ink": "#E9FFF1",
+      "accent": "#8B85FF",
+      "accentInk": "#030806",
+      "surface": "#0A1A12",
+      "muted": "#5FA77E"
+    },
+    "fonts": {
+      "display": "geist",
+      "text": "geist"
+    },
+    "anchor": {
+      "kind": "icono",
+      "ref": "terminal",
+      "source": "Lucide (ISC); el cubo de alambre y la grilla dibujados en código"
+    },
+    "tab": "que-es-linux.md",
+    "cierre": {
+      "tratamiento": "gesto-en-el-recurso",
+      "gesto": "enviar",
+      "porque": "El cierre es la PC retro con el modelo mental en la pantalla; el gesto de enviar sale en una tarjeta del acento encima, con 'Mándaselo a quien le teme a la terminal'."
+    }
+  },
+  "gateA": {
+    "approved": true,
+    "date": "2026-11-17",
+    "notes": "Ronda de preguntas con AskUserQuestion. Pedido inicial: \"Quiero copiar ese video con nuestro branding y avatar. Espero poder alcanzar el mismo arte visual sin complicarnos tanto. Espero no perder la claridad. Dame una sugerencia de CTA para disparar más el reel.\" Si hace falta una imagen con IA, con su suscripción de Antigravity (agy -p). Arte 3D: \"Alambre en código + PC con agy (Recomendada)\". Linus Torvalds: \"Foto libre de Wikimedia\". CTA: \"Enviar a un amigo (Recomendada)\" (\"Mándaselo a ese amigo que todavía le tiene miedo a la terminal\"). Color: \"Mundo verde, violeta en lo clave (Recomendada)\"."
+  },
+  "gateB": {
+    "approved": true,
+    "date": "2026-11-17",
+    "video": "09a89cf696710a0a91be9ed3d9b6b458fff179a6cbf91e83e4f590ede5f75f5d",
+    "notes": "Jeremy: \"apruebo no publiquees\". El video está aprobado, pero no se publica hasta que él lo pida."
+  },
+  "visualFrozen": {
+    "hash": "41554d051690b17b",
+    "date": "2026-11-17"
+  }
+}

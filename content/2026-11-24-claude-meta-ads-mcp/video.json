@@ -1,0 +1,198 @@
+{
+  "$schema": "../../schemas/video.schema.json",
+  "format": "corto",
+  "topic": "Conectar Meta Ads a Claude con MCP y generar anuncios con Higgsfield",
+  "world": "Centro de control oscuro SaaS donde Claude integra la tarjeta de Meta Ads, conecta por MCP y orquesta anuncios en pantalla",
+  "meter": {
+    "label": "Flujo",
+    "from": "0/3",
+    "to": "3/3"
+  },
+  "cover": {
+    "scene": "absorbe",
+    "at": 1.6
+  },
+  "target": 31,
+  "hooks": [
+    {
+      "said": "Claude ya controla Meta Ads por ti.",
+      "onScreen": "Claude ya controla Meta Ads",
+      "formula": 4
+    },
+    {
+      "said": "Ya no necesitas abrir el panel de Meta Ads para lanzar campañas.",
+      "onScreen": "Adiós al panel manual",
+      "formula": 20
+    },
+    {
+      "said": "Conecta Meta Ads dentro de Claude en treinta segundos.",
+      "onScreen": "Meta Ads dentro de Claude",
+      "formula": 24
+    }
+  ],
+  "scenes": [
+    {
+      "id": "absorbe",
+      "say": "Claude ya controla Meta Ads por ti.",
+      "see": "Sobre fondo oscuro con brillo cyan, el nodo de Claude absorbe la tarjeta limpia de Meta Ads con un destello rápido mientras tu avatar asoma abajo a la izquierda.",
+      "resource": "comparacion",
+      "intent": "Captar la atención en dos segundos mostrando que Claude centraliza el control de Meta Ads.",
+      "metaphor": "Absorción limpia de la tarjeta de Meta Ads hacia el espacio de trabajo de Claude sin rayar ni tapar su isotipo.",
+      "alternatives": [
+        "Dos ventanas lado a lado",
+        "Ventana clásica minimizada"
+      ],
+      "motion": "Destello breve al acoplarse, resorte del módulo central y entrada lateral del avatar ocupando menos de un tercio."
+    },
+    {
+      "id": "conecta",
+      "say": "Enlazas tu cuenta. Directo en Claude.",
+      "see": "Una píldora de Claude arriba envía puntos cyan animados hacia la tarjeta Meta Ads, que cambia de borde punteado a estado Conectado.",
+      "resource": "proceso",
+      "intent": "Visualizar la conexión directa entre la cuenta de anuncios y Claude.",
+      "metaphor": "Nodo puente con flujo de datos luminoso que pasa de pendiente a conectado.",
+      "alternatives": [
+        "Diagrama horizontal simple",
+        "Icono de enchufe"
+      ],
+      "motion": "Puntos en cascada descendente y cambio de borde punteado a línea sólida cyan al decir conectado."
+    },
+    {
+      "id": "capacidades",
+      "say": "Crea campañas. Gestiona anuncios y lee métricas.",
+      "see": "Tres tarjetas oscuras apiladas muestran una a una cada acción: Campañas activas, Anuncios en lote y Métricas leídas.",
+      "resource": "capas",
+      "intent": "Dejar claras las tres tareas concretas que ejecuta la conexión.",
+      "metaphor": "Pila vertical de tres módulos que se iluminan con cada verbo de la voz.",
+      "alternatives": [
+        "Tres columnas estrechas",
+        "Lista con texto plano"
+      ],
+      "motion": "Cada tarjeta salta con resorte desde abajo sincronizada con campañas, anuncios y métricas."
+    },
+    {
+      "id": "velocidad",
+      "say": "30 segundos.",
+      "see": "Un reloj minimalista gira su aguja sobre la cifra gigante 30 SEGUNDOS mientras tu avatar reaparece en la esquina inferior.",
+      "resource": "cifra",
+      "intent": "Eliminar la barrera percibida mostrando que la configuración toma medio minuto.",
+      "metaphor": "Cronómetro limpio que remata con el número grande en el acento.",
+      "alternatives": [
+        "Barra de carga horizontal",
+        "Texto centrado sin objeto"
+      ],
+      "motion": "La aguja barre el círculo en medio segundo, la cifra 30 golpea con escala y el avatar entra y sale al ritmo."
+    },
+    {
+      "id": "buscar",
+      "say": "Busca Meta Ads MCP en Google. Copia el link.",
+      "see": "Una barra de búsqueda oscura escribe Meta Ads MCP, destaca el resultado ilustrativo del conector y el cursor pulsa Copiar enlace hasta mostrar Enlace copiado.",
+      "resource": "captura-anotada",
+      "intent": "Mostrar el primer paso operativo para obtener la URL del servidor MCP.",
+      "metaphor": "Interfaz de buscador oscura guiada por cursor hasta copiar el enlace.",
+      "alternatives": [
+        "Enlace escrito en texto plano",
+        "Tarjeta estática"
+      ],
+      "motion": "Tipeo progresivo en la barra, desplazamiento del cursor al botón cyan y rebote de confirmación."
+    },
+    {
+      "id": "configurar",
+      "say": "En Claude abre Personalizar y Conectores. Toca el más y pégalo.",
+      "see": "El panel lateral de Claude resalta Personalizar y Conectores; el botón más abre el modal con la URL ilustrativa y enciende el interruptor Meta Ads.",
+      "resource": "captura-anotada",
+      "intent": "Enseñar la ruta exacta de configuración dentro de Claude para que nadie se pierda.",
+      "metaphor": "Recorrido interactivo paso a paso dentro del menú y modal de conectores.",
+      "alternatives": [
+        "Lista numerada de menú",
+        "Archivo JSON manual"
+      ],
+      "motion": "Cursor recorre el menú lateral, abre el formulario modal con resorte, rellena la ruta y activa el toggle."
+    },
+    {
+      "id": "tendencias",
+      "say": "Pídele descubrir tendencias ocultas que se escapan en Meta Ads.",
+      "see": "El chat de Claude muestra la etiqueta Meta Ads, escribe el prompt y dibuja una gráfica ascendente en cyan con la señal clave mientras el avatar asoma al revelar el dato.",
+      "resource": "artefacto",
+      "intent": "Demostrar el valor analítico real al cruzar datos de anuncios dentro del chat.",
+      "metaphor": "Prompt conectado que traza en vivo la tendencia oculta sobre una curva comparativa.",
+      "alternatives": [
+        "Tabla numérica pequeña",
+        "Resumen en texto"
+      ],
+      "motion": "Tipeo del prompt en pantalla, trazo continuo de la curva ascendente y sello de señal al final."
+    },
+    {
+      "id": "higgsfield",
+      "say": "Suma Higgsfield. Diseña diez anuncios y arma la campaña.",
+      "see": "Bajo Higgsfield más Claude aparecen diez tarjetas de creatividades en dos filas; luego se condensan en la barra de campaña con diez ranuras llenas y el sello PUBLICADA.",
+      "resource": "matriz",
+      "intent": "Mostrar el paso de análisis a generación masiva de anuncios y montaje completo.",
+      "metaphor": "Cuadrícula de diez piezas creativas que alimentan una campaña lista y sellada.",
+      "alternatives": [
+        "Tres tarjetas sueltas",
+        "Un solo anuncio de muestra"
+      ],
+      "motion": "Aparición en cascada rápida de las diez creatividades y golpe del sello inclinado PUBLICADA."
+    },
+    {
+      "id": "cierre",
+      "say": "¿Presupuesto libre o solo lectura? Comenta Solo métricas o Piloto automático en Claude.",
+      "see": "Dos tarjetas de postura frente a frente (SOLO MÉTRICAS contra PILOTO AUTOMÁTICO) encima de la caja de comentarios, con el avatar regresando abajo a la izquierda.",
+      "resource": "comparacion",
+      "intent": "Cerrar el arco de control sobre Meta Ads disparando debate inmediato en comentarios.",
+      "metaphor": "Dos botones de bando sobre el hilo de comentarios para responder en dos palabras.",
+      "alternatives": [
+        "Bandeja de mensajes directos",
+        "Pregunta abierta sin opciones"
+      ],
+      "motion": "Las dos opciones alternan brillo cyan mientras la caja de comentario invita a escribir y el avatar acompaña desde abajo."
+    }
+  ],
+  "caption": "Conecta Meta Ads dentro de Claude en 30 segundos y sin abrir el panel clásico.\n\nLo mejor del flujo MCP es que pasas del conector a detectar patrones ocultos en tus anuncios y, al sumarle Higgsfield, montas diez creatividades en una sola tanda.\n\nLa duda real es hasta dónde darle permisos a la IA.\n\n¿Presupuesto libre o solo lectura? Comenta SOLO MÉTRICAS o PILOTO AUTOMÁTICO.\n\n#claudecode #metaads #mcp #inteligenciaartificial #automatizacion",
+  "art": {
+    "direction": "capa-por-capa",
+    "dealt": [
+      "capa-por-capa",
+      "terminal",
+      "elige-tu-camino"
+    ],
+    "reason": "Réplica parecida del referente oscuro con bloques SaaS apilados y recorrido de interfaz; capa-por-capa mantiene el fondo casi negro, las tarjetas derivadas y los colores propios de Claude y Meta.",
+    "borrowed": [],
+    "palette": {
+      "bg": "#090C0C",
+      "ink": "#F4F7F7",
+      "accent": "#26E0CE",
+      "accentInk": "#061414",
+      "surface": "#131A1C",
+      "muted": "#8FA3A6"
+    },
+    "fonts": {
+      "display": "archivo",
+      "text": "geist"
+    },
+    "anchor": {
+      "kind": "logo",
+      "ref": "claude",
+      "source": "Simple Icons / Anthropic"
+    },
+    "tab": "meta-ads-mcp.md",
+    "cierre": {
+      "tratamiento": "fila-de-gestos",
+      "gesto": "comentar",
+      "porque": "El cierre enfrenta dos bandos claros y lleva directo al gesto de comentar."
+    }
+  },
+  "gateA": {
+    "approved": true,
+    "date": "2026-11-24",
+    "notes": "Tema: flujo completo Claude + Meta Ads MCP + Higgsfield en español neutro. Gancho: Meta Ads absorbido dentro de Claude ('Claude ya controla Meta Ads por ti'), sin cortar logos. Avatar: por momentos en escenas clave en esquina inferior al 25-30% (max 1/3) para dejar aire a las interfaces. CTA: dilema de dos bandos ('SOLO MÉTRICAS' o 'PILOTO AUTOMÁTICO') para disparar comentarios con entusiasmo."
+  },
+  "gateB": {
+    "approved": false
+  },
+  "visualFrozen": {
+    "hash": "3799e3b317bbf762",
+    "date": "2026-11-24"
+  }
+}

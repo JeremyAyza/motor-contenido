@@ -1,0 +1,239 @@
+{
+  "$schema": "../../schemas/video.schema.json",
+  "format": "largo",
+  "topic": "Por qué Rust evita bugs de memoria al compilar sin garbage collector",
+  "world": "Un laboratorio técnico oscuro (#0F181B) con foco circular a la derecha donde un cubo 2.5D de memoria y sus punteros muestran el salto de C/C++ al borrow checker de Rust.",
+  "meter": {
+    "label": "Memoria verificada",
+    "from": "0%",
+    "to": "100%"
+  },
+  "cover": {
+    "scene": "gancho",
+    "at": 2.2
+  },
+  "target": 147,
+  "hooks": [
+    {
+      "said": "¿Por qué todos están eligiendo Rust ahora?",
+      "onScreen": "¿POR QUÉ RUST?",
+      "formula": 16
+    },
+    {
+      "said": "¿Qué problema resuelve Rust que otros no?",
+      "onScreen": "EL SECRETO DE RUST",
+      "formula": 16
+    }
+  ],
+  "scenes": [
+    {
+      "id": "gancho",
+      "say": "¿Por qué todos están eligiendo Rust ahora? Ataca un problema de décadas en sistemas. Velocidad de C o C++. Pero sin bugs de RAM.",
+      "see": "El logo oficial de Rust salta dentro de un anillo punteado verde lima en el foco derecho; debajo aparece una ficha de C y C++ con el rótulo bajo nivel.",
+      "resource": "comparacion",
+      "intent": "Plantar la pregunta central y la promesa de Rust frente a C y C++.",
+      "metaphor": "Un núcleo de laboratorio con anillo de precisión que recibe el emblema de Rust sobre la base de sistemas.",
+      "alternatives": [
+        "Dos carriles paralelos de código",
+        "Un cronómetro comparando velocidades"
+      ],
+      "motion": "El anillo punteado gira continuo; el logo entra con pop al decir Rust y la ficha inferior desliza al decir sistemas."
+    },
+    {
+      "id": "bajo-nivel",
+      "say": "C y C++ controlan directo la RAM y la CPU. Mueven sistemas operativos y motores de bases de datos. También navegadores web y motores de juegos en C++.",
+      "see": "Matriz de celdas de memoria numeradas 00 a 07 junto a un chip de RAM; luego cuatro tarjetas apiladas de sistemas, bases, navegadores y motores.",
+      "resource": "capas",
+      "intent": "Mostrar por qué C y C++ siguen siendo la base del software crítico.",
+      "metaphor": "Celdas físicas de memoria alineadas junto al silicio y cuatro bloques apilados del software que depende de ellas.",
+      "alternatives": [
+        "Un árbol de dependencias",
+        "Una lista simple de texto"
+      ],
+      "motion": "Las celdas 00 a 07 se iluminan en secuencia con la voz y luego entran las cuatro tarjetas escalonadas."
+    },
+    {
+      "id": "puntero-colgado",
+      "say": "Pero ese control trae riesgo. Tu programa reserva memoria en el heap y guarda un puntero. Luego esa memoria se libera. Pero el puntero sigue vivo. Si vuelve a usarlo, ocurre un fallo use-after-free. El proceso cae o corrompe datos. O peor: corre normal hasta fallar en producción.",
+      "see": "Un cubo 2.5D naranja llamado DATA aparece en el bloque HEAP conectado a un nodo pointer; el cubo pasa a rojo FREED con alerta INVALID ACCESS mientras el puntero sigue apuntando.",
+      "resource": "anatomia",
+      "intent": "Hacer visible qué es un puntero colgante y cómo nace un use-after-free.",
+      "metaphor": "Un bloque físico DATA en el heap conectado por un cable azul al puntero que queda apuntando al vacío rojo.",
+      "alternatives": [
+        "Una flecha apuntando a una celda vacía",
+        "Un mensaje de segfault en terminal"
+      ],
+      "motion": "El cubo DATA sube con resorte, el cable azul conecta pointer, luego el cubo parpadea a rojo FREED y dispara la alerta."
+    },
+    {
+      "id": "otros-fallos",
+      "say": "Y eso es solo una categoría. También hay buffer overflows y punteros nulos. Sumale liberaciones dobles y data races entre threads.",
+      "see": "Cuatro tarjetas rojas de fallo apiladas dentro del foco derecho: buffer overflow, null pointer, double free y data race.",
+      "resource": "capas",
+      "intent": "Dejar claro que el use-after-free es apenas la punta del problema en memoria manual.",
+      "metaphor": "Cuatro placas de advertencia del laboratorio apilándose una sobre otra en rojo alerta.",
+      "alternatives": [
+        "Una cuadrícula de 4 íconos",
+        "Un contador de CVEs"
+      ],
+      "motion": "Cada placa entra con un golpe seco sincronizada con su palabra en la voz."
+    },
+    {
+      "id": "garbage-collector",
+      "say": "Java, Go, C# o JavaScript evitan esto con un garbage collector. Tú pides memoria y el runtime decide cuándo limpiarla. Eso hace el código más simple. Pero agrega carga en ejecución y latencia menos predecible.",
+      "see": "Caja GARBAGE COLLECTOR conectada a logos oficiales de Java, Go, C# y JavaScript; luego un trazo de latencia con picos irregulares bajo la caja.",
+      "resource": "datos",
+      "intent": "Explicar el precio del garbage collector frente al control directo.",
+      "metaphor": "Un recolector automático en el runtime que frena el flujo con picos de latencia impredecibles.",
+      "alternatives": [
+        "Una balanza de peso vs velocidad",
+        "Dos barras comparativas"
+      ],
+      "motion": "Los cuatro logos poppean conectados a la caja del GC y luego una línea de latencia dibuja picos bruscos."
+    },
+    {
+      "id": "ownership",
+      "say": "Rust toma otro camino. En vez de limpiar en runtime, frena los fallos al compilar. Su base es el ownership: cada dato tiene un dueño. Cuando el dueño sale del scope, la RAM se limpia sin garbage collector.",
+      "see": "Flujo COMPILE hacia RUN marcado en verde al compilar; luego un bloque scope con el cubo DATA que se recoge al cerrar la llave.",
+      "resource": "proceso",
+      "intent": "Explicar la idea central de ownership sin necesidad de un runtime.",
+      "metaphor": "Un cubo DATA atado a un dueño dentro de una llave de código que se cierra y limpia al instante.",
+      "alternatives": [
+        "Un ticket de préstamo con fecha de vencimiento",
+        "Dos cajas dentro de un sobre"
+      ],
+      "motion": "El flujo ilumina COMPILE en verde lima; aparece el bloque scope con el cubo DATA y al cerrar la llave el cubo se limpia con un destello."
+    },
+    {
+      "id": "borrowing",
+      "say": "Otra parte puede pedir el dato &value prestado. Pero el compilador de Rust rastrea cada referencia. La regla base es clara: muchos lectores o un escritor. Nunca combinaciones inseguras en RAM.",
+      "see": "El cubo DATA conectado al nodo owner arriba y al nodo &value abajo; luego bifurcación entre varios lectores verdes y un escritor naranja exclusivo.",
+      "resource": "anatomia",
+      "intent": "Mostrar visualmente la regla de borrowing: múltiples lectores o un escritor exclusivo.",
+      "metaphor": "Cables de préstamo etiquetados &value que solo permiten múltiples líneas verdes o una sola línea naranja.",
+      "alternatives": [
+        "Semáforo de lectura y escritura",
+        "Candado sobre el cubo DATA"
+      ],
+      "motion": "Aparecen primero múltiples líneas de lectores en verde y luego conmutan a una sola línea de escritor exclusiva."
+    },
+    {
+      "id": "concurrencia",
+      "say": "En concurrencia esto brilla. Si dos threads intentan editar la misma memoria, Rust rechaza el código antes de correr. Mueve bugs de runtime hacia la compilación.",
+      "see": "Dos nodos THREAD 1 y THREAD 2 chocan sobre el cubo DATA con alerta roja DATA RACE y cae un sello REJECTED AT COMPILE TIME antes de RUN.",
+      "resource": "comparacion",
+      "intent": "Conectar el borrow checker con la prevención de data races antes de ejecutar.",
+      "metaphor": "Dos hilos chocando contra el mismo cubo bloqueados por un sello del compilador antes de tocar producción.",
+      "alternatives": [
+        "Dos trenes en la misma vía",
+        "Una barrera entre desarrollo y producción"
+      ],
+      "motion": "Los dos hilos convergen en el cubo, estalla el borde rojo DATA RACE y cae el sello inclinado sobre la línea de tiempo."
+    },
+    {
+      "id": "curva-aprendizaje",
+      "say": "La contra es un compilador estricto. Código que parece sano choca contra el borrow checker. Aprender Rust cuesta más. Pero arreglas el bug en tu editor antes de sufrir en producción.",
+      "see": "Tarjeta de código main.rs con error subrayado en rojo del borrow checker y debajo un eje DEVELOPMENT hacia PRODUCTION atrapando el fallo temprano.",
+      "resource": "artefacto",
+      "intent": "Reconocer honestamente la fricción de aprender Rust y por qué compensa.",
+      "metaphor": "Un muro rojo de error en el editor que detiene el fallo antes de cruzar la línea hacia producción.",
+      "alternatives": [
+        "Una curva empinada de aprendizaje",
+        "Dos relojes de tiempo de debug"
+      ],
+      "motion": "El código aparece línea por línea, la referencia conflictiva se marca en rojo y el marcador de bug queda fijado en DEVELOPMENT."
+    },
+    {
+      "id": "escala-moderna",
+      "say": "Ese trato hoy convence más. El software corre en paralelo sobre múltiples CPUs. La infraestructura cloud escala enorme y nadie quiere perder rendimiento ni memoria segura.",
+      "see": "Varios hilos convergen sobre un cubo DATA que se multiplica en cuadrícula dentro del foco, junto a una etiqueta verde de memoria segura.",
+      "resource": "escala",
+      "intent": "Explicar por qué el trade-off de Rust importa hoy en sistemas modernos.",
+      "metaphor": "Un solo cubo DATA multiplicándose en paralelo bajo múltiples conexiones activas.",
+      "alternatives": [
+        "Un rack de servidores creciendo",
+        "Un gráfico de barras de concurrencia"
+      ],
+      "motion": "El cubo central se replica hacia una grilla 2x2 mientras los hilos pulsan hacia él."
+    },
+    {
+      "id": "industria-cli",
+      "say": "Por eso Rust entra en cloud, bases, navegadores y dev tools. El kernel de Linux ya lo soporta. Microsoft, Google, Amazon y Cloudflare invierten en él. Compila directo a binario nativo sin intérprete para herramientas CLI.",
+      "see": "Capas de sectores seguidas de tarjetas con logos oficiales de Linux, Microsoft, Google, AWS y Cloudflare; cierra con main.rs compilando a un bloque BINARY.",
+      "resource": "capas",
+      "intent": "Respaldar la adopción real de Rust en infraestructura y CLIs sin intérprete.",
+      "metaphor": "Un mosaico de marcas reales respaldando el ecosistema y un bloque fuente que se comprime en un binario nativo.",
+      "alternatives": [
+        "Una lista vertical con puntos",
+        "Un mapa de nodos del ecosistema"
+      ],
+      "motion": "Las tarjetas de sectores se transforman en los 5 logos oficiales y luego main.rs se compacta en el bloque BINARY."
+    },
+    {
+      "id": "cierre",
+      "say": "C y C++ confían en el programador. El garbage collector confía en el runtime. Rust obliga al compilador a probar que la RAM es segura antes de ejecutar. ¿Vale la pena pelear con el borrow checker de Rust, o para la mayoría basta con elegir Go o TypeScript ahora?",
+      "see": "Tabla final de tres filas (C/C++ -> PROGRAMADOR, GC -> RUNTIME, RUST -> COMPILADOR), logo oficial de Rust y el dilema de comentarios en tipografía grande.",
+      "resource": "comparacion",
+      "intent": "Resumir los tres modelos mentales en una tabla capturable y abrir debate en comentarios.",
+      "metaphor": "Tres contratos de confianza apilados donde el compilador asume la prueba antes de correr.",
+      "alternatives": [
+        "Tres columnas lado a lado",
+        "Una balanza final"
+      ],
+      "motion": "Las tres filas entran de arriba abajo, la fila de Rust se ilumina en verde lima y remata el dilema para comentar."
+    }
+  ],
+  "caption": "3 formas de manejar memoria: C++, garbage collector y el borrow checker de Rust.\n\nEn C y C++, un puntero libre en el heap provoca un bug use-after-free, un buffer overflow o un data race entre threads. Java, Go, C# y JavaScript lo esquivan en runtime con garbage collector, pero suman latencia menos predecible.\n\nA mí me parece un giro brutal para sistemas: Rust mueve esa pelea al compilador con ownership (muchos lectores o un escritor) y compila main.rs directo a binario nativo. Linux, Microsoft, Google, AWS y Cloudflare ya lo usan.\n\n¿Tú peleas con el borrow checker de Rust, o para tus proyectos eliges Go o TypeScript? Te leo abajo.\n\n#rustlang #programacion #ingenieriadesoftware",
+  "art": {
+    "direction": "capa-por-capa",
+    "dealt": [
+      "capa-por-capa",
+      "personaje",
+      "terminal"
+    ],
+    "reason": "Replica el laboratorio técnico oscuro del referente con bloques apilados por capas, trazos limpios y logos oficiales de marcas reales, adaptado a @jacket.dev.",
+    "borrowed": [
+      "personaje",
+      "terminal",
+      "antes-despues"
+    ],
+    "palette": {
+      "bg": "#0F181B",
+      "ink": "#F3F5F2",
+      "accent": "#C3ED7B",
+      "accentInk": "#0F181B",
+      "surface": "#162428",
+      "muted": "#8FA3A8"
+    },
+    "fonts": {
+      "display": "archivo",
+      "text": "geist"
+    },
+    "anchor": {
+      "kind": "logo",
+      "ref": "rust",
+      "source": "Simple Icons (rust)"
+    },
+    "tab": "por-que-rust.md",
+    "cierre": {
+      "tratamiento": "solo-tipografia",
+      "gesto": "comentar",
+      "porque": "La última escena cierra con una tabla capturable de tres modelos mentales y un dilema directo para provocar debate en comentarios."
+    }
+  },
+  "gateA": {
+    "approved": true,
+    "date": "2026-11-24",
+    "notes": "Mantener tema exacto de Rust (ownership y borrow checker) pese a go-vs-rust reciente. CTA de dilema productivo sobre si vale la pena el borrow checker frente a Go o TypeScript. Visuales 100% código limpio en Remotion (SVG/React + cubo 2.5D + tarjetas + logos oficiales), sin IA extra. Duración fiel (~145 s, formato largo) y avatar abajo a la izquierda casi todo el video, apartándose solo si una grilla de logos o tabla necesita ancho."
+  },
+  "gateB": {
+    "approved": true,
+    "date": "2026-11-24",
+    "video": "778e57ea4c160216685c8af57e9339f5a8d7b7f5e7f01c597766ab60d75702e9",
+    "notes": "Aprobado por Jeremy en chat; no publicar todavía."
+  },
+  "visualFrozen": {
+    "hash": "40fbae611f7e1b84",
+    "date": "2026-11-24"
+  }
+}

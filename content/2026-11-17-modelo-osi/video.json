@@ -1,0 +1,293 @@
+{
+  "$schema": "../../schemas/video.schema.json",
+  "format": "largo",
+  "topic": "El modelo OSI explicado con el viaje de una foto: las 7 capas, el encapsulamiento, cómo diagnosticar por capa y TCP/IP",
+  "world": "Una pila isométrica de siete placas de neón, una por capa, flotando sobre una grilla oscura entre Seúl y Nueva York; la foto baja por la pila, cruza el planeta y sube por la pila del otro lado.",
+  "meter": {
+    "label": "Capas",
+    "from": "0/7",
+    "to": "7/7"
+  },
+  "cover": {
+    "scene": "capas",
+    "at": 2.5
+  },
+  "target": 135.4,
+  "hooks": [
+    {
+      "said": "El modelo OSI, con una foto.",
+      "onScreen": "El modelo OSI, con una foto",
+      "formula": 27
+    },
+    {
+      "said": "Mandas una foto y llega en un segundo. Esto es todo lo que pasa en ese segundo.",
+      "onScreen": "Lo que pasa en un segundo",
+      "formula": 28
+    },
+    {
+      "said": "Tu foto pasa por siete capas antes de llegar.",
+      "onScreen": "Tu foto cruza 7 capas",
+      "formula": 3
+    }
+  ],
+  "scenes": [
+    {
+      "id": "gancho",
+      "say": "El modelo OSI, con una foto. Camila está en Seúl y le va a mandar a su novio, en Nueva York, la foto de su gato.",
+      "see": "Desde el cuadro 1, el teléfono de Camila en el centro, con su chat abierto: arriba 'Novio · Nueva York', una burbuja de él '¿Y el michi?' y, abajo, la foto del gato lista para enviar con el botón de enviar en el acento. Encima, el rótulo 'El modelo OSI, con una foto'. En 'Seúl' aparece una etiqueta 'CAMILA · SEÚL' sobre el teléfono; en 'Nueva York' otra etiqueta 'NUEVA YORK' asoma a la derecha con una línea punteada que sale del teléfono.",
+      "resource": "captura-anotada",
+      "intent": "Que vamos a seguir algo cotidiano, una foto que Camila manda, para entender el modelo OSI.",
+      "metaphor": "Un chat de mensajería con una foto a punto de salir.",
+      "alternatives": [
+        "Un sobre con la foto adentro y dos direcciones",
+        "Un mapa con dos puntos, Seúl y Nueva York"
+      ],
+      "motion": "El teléfono sube con resorte; las burbujas entran una a una; la foto se desliza al campo de envío; la línea punteada se dibuja hacia la derecha."
+    },
+    {
+      "id": "segundo",
+      "say": "Toca enviar. Un segundo después, él la ve.",
+      "see": "El teléfono de Camila se encoge a la izquierda y aparece el de su novio a la derecha. En 'enviar' el botón se hunde y la foto sale por un arco; arriba, el titular enorme '1 SEGUNDO' y una barra de tiempo que se llena de 0 a 1 s. En 'la ve' la foto cae en el chat del novio con dos checks azules.",
+      "resource": "comparacion",
+      "intent": "Que el envío parece instantáneo: un segundo de punta a punta.",
+      "metaphor": "Dos teléfonos y un cronómetro de un segundo entre ellos.",
+      "alternatives": [
+        "Un reloj de arena que cae en un instante",
+        "Un salto de la foto de un teléfono al otro"
+      ],
+      "motion": "El botón se hunde; la foto vuela en arco; la barra se llena de golpe; la foto aterriza con un pop y los checks se encienden."
+    },
+    {
+      "id": "capas",
+      "say": "Pero en ese segundo, la foto viajó por siete capas: el modelo OSI, interconexión de sistemas abiertos. Sigámosla.",
+      "see": "Los teléfonos se apagan y aparece la protagonista: una pila isométrica de siete placas redondeadas con borde de neón, del 7 arriba al 1 abajo, rotuladas a la derecha: 7 Aplicación, 6 Presentación, 5 Sesión, 4 Transporte, 3 Red, 2 Enlace de datos, 1 Física. El avatar abajo a la izquierda. En 'siete capas' las placas caen una sobre otra en cadena; en 'OSI' arriba aparecen las letras O, S, I grandes y en 'interconexión de sistemas abiertos' cada letra suma su palabra: Open, Systems, Interconnection. En 'Sigámosla' la foto aparece flotando sobre la placa 7.",
+      "resource": "capas",
+      "intent": "Que el modelo OSI son siete capas apiladas por las que pasa todo lo que mandas.",
+      "metaphor": "Un edificio de siete pisos que la foto baja de arriba abajo.",
+      "alternatives": [
+        "Siete cajas que se meten una dentro de otra",
+        "Una escalera de siete peldaños"
+      ],
+      "motion": "Las placas caen una por una con peso y un rebote corto; las letras OSI se sellan; la foto baja flotando hasta quedar sobre la placa 7."
+    },
+    {
+      "id": "aplicacion",
+      "say": "Capa siete, aplicación. Todo empieza en la app de mensajes de Camila: hay que mandarle esta foto a su novio. Aquí viven las apps y sus protocolos de todos los días, como HTTP para las webs y DNS para encontrar direcciones.",
+      "see": "Arriba a la izquierda, un 7 enorme en naranja con 'CAPA · APLICACIÓN'. La pila se inclina y la placa 7 se separa y se enciende en naranja, con la foto encima. En 'hay que mandarle' una burbuja sale de la foto con 'Enviar a: Novio'. En 'apps' una fila de iconos de apps (chat, correo, música, mapas, cámara, búsqueda, video, web) se enciende sobre la placa. En 'HTTP' aparecen chips HTTP y HTTPS; en 'DNS' un panel de terminal: 'dig api.chat.example' y la respuesta '203.0.113.7'.",
+      "resource": "captura-anotada",
+      "intent": "Que la capa 7 es donde vive la app que usas y sus protocolos, como HTTP y DNS.",
+      "metaphor": "El piso de arriba, donde la app arma el pedido.",
+      "alternatives": [
+        "Una ventanilla donde la app entrega el paquete",
+        "Un escritorio con formularios HTTP y DNS"
+      ],
+      "motion": "La placa 7 sube y brilla; la burbuja aparece con resorte; los iconos se encienden en cadena; los chips caen con un sello; la terminal escribe la consulta."
+    },
+    {
+      "id": "presentacion",
+      "say": "Capa seis, presentación. La foto se prepara: se comprime para que pese menos y se cifra para que nadie la lea. Ya va empacada y con candado.",
+      "see": "El número cambia a un 6 en rojo con 'CAPA · PRESENTACIÓN'; la foto baja a la placa 6, que se enciende. En 'comprime' un panel: 'Píxeles: 7.680.000 bytes' y debajo 'JPEG: 312.680 bytes', con la barra de tamaño que se encoge y el chip 'COMPRIMIR'. En 'cifra' la foto se vuelve un bloque de ruido con un candado y el chip 'CIFRAR · AES-256'. En 'empacada' aparece '24,6× más chica'.",
+      "resource": "datos",
+      "intent": "Que la capa 6 deja la foto lista para viajar: más liviana y cifrada.",
+      "metaphor": "Una foto que se dobla y se mete en una caja con candado.",
+      "alternatives": [
+        "Una maleta que se comprime al vacío",
+        "Un traductor que pasa la foto a un idioma secreto"
+      ],
+      "motion": "La foto baja de placa; la barra se encoge de golpe; la foto se pixela y se vuelve ruido; el candado cae con un clic."
+    },
+    {
+      "id": "sesion",
+      "say": "Capa cinco, sesión. El teléfono y el servidor de la app abren una conversación, como una llamada que sigue abierta mientras hablan.",
+      "see": "Un 5 en rosa con 'CAPA · SESIÓN'; el bloque cifrado baja a la placa 5. En 'teléfono' y 'servidor' aparecen dos nodos en los extremos de la placa, un teléfono y un servidor, y entre ellos se tiende una línea. En 'llamada' la línea late como una llamada en curso con un contador '00:01'. En 'abierta' una etiqueta 'SESIÓN ABIERTA' se queda encendida.",
+      "resource": "metafora",
+      "intent": "Que la capa 5 mantiene abierta la conversación entre los dos lados.",
+      "metaphor": "Una llamada telefónica que queda abierta mientras hablan.",
+      "alternatives": [
+        "Una puerta que se abre y se sostiene",
+        "Un hilo tendido entre dos vasos"
+      ],
+      "motion": "El bloque baja; los nodos aparecen con pop; la línea se tiende de un lado al otro; el pulso viaja por la línea en loop."
+    },
+    {
+      "id": "transporte",
+      "say": "Capa cuatro, transporte. La foto es muy grande para viajar entera, así que se corta en pedazos numerados. Eso es TCP: si se pierde uno, lo vuelve a pedir, porque en una foto cada pedazo importa. Una videollamada usaría UDP: es más rápido, pero el pedazo perdido se salta.",
+      "see": "Un 4 en violeta con 'CAPA · TRANSPORTE'. En 'se corta' el bloque se parte en una grilla de 5×5 cubitos isométricos; en 'número' cada cubo muestra su número del 1 al 25. En 'TCP' una tarjeta 'TCP' con una fila de piezas #5 #6 #7 #8 donde falta la #7, y en 'lo vuelve a pedir' una flecha de regreso y la #7 llega: 'Espera a la #7'. En 'cada pedazo importa' la foto del gato con un hueco cuadrado. En 'UDP' una segunda tarjeta al lado, 'UDP · videollamada', con un cuadro de video y la fila #5 #6 #8 #9: 'Se salta la #7' y la etiqueta 'MÁS RÁPIDO'.",
+      "resource": "comparacion",
+      "intent": "Que la capa 4 corta en pedazos numerados, y que TCP no pierde ninguno mientras UDP prefiere velocidad.",
+      "metaphor": "Un rompecabezas numerado que se manda por piezas.",
+      "alternatives": [
+        "Un tren de vagones numerados",
+        "Cartas numeradas en sobres separados"
+      ],
+      "motion": "El bloque se parte en cubos que se separan con un rebote; los números aparecen en cascada; la #7 vuelve por la flecha; las dos tarjetas suben lado a lado."
+    },
+    {
+      "id": "red",
+      "say": "Capa tres, red. Cada pedazo lleva una etiqueta con la IP de destino, como la dirección final de un paquete.",
+      "see": "Un 3 en índigo con 'CAPA · RED'; un cubo baja a la placa 3. En 'etiqueta' se pega encima del cubo la etiqueta 'PARA 203.0.113.7'. En 'dirección IP' se abre debajo un panel 'Encabezado IPv4' con cuatro filas: Para 203.0.113.7, De 192.168.1.23 (teléfono de Camila), Tiempo de vida 64 saltos, Verificación 0x1b0f; la fila 'Para' se resalta. En 'paquete' la etiqueta se marca como la dirección de una caja.",
+      "resource": "anatomia",
+      "intent": "Que la capa 3 le pone a cada pedazo la dirección IP del destino final.",
+      "metaphor": "Una etiqueta de envío pegada en un paquete.",
+      "alternatives": [
+        "Una placa de matrícula",
+        "Un sobre con la dirección escrita"
+      ],
+      "motion": "El cubo baja; la etiqueta se pega con un sello; las filas del panel aparecen una por una; la fila 'Para' se ilumina."
+    },
+    {
+      "id": "enlace",
+      "say": "Capa dos, enlace de datos. Primero, el pedazo tiene que llegar al router de la casa. Para eso lleva una segunda etiqueta, la dirección MAC. Es como decir: primero llévalo a la oficina de correos de la esquina.",
+      "see": "Un 2 en azul con 'CAPA · ENLACE DE DATOS'; el cubo baja a la placa 2 con su etiqueta IP. En 'router' abajo aparece un recorrido: el teléfono, una flecha corta a un router con 'Primera parada: el router de casa', y una línea punteada larga hacia 'Nueva York'. En 'segunda etiqueta' se pega otra etiqueta encima, 'MAC 3C:22:FB:9A:41:07'. En 'oficina de correos' el tramo teléfono-router se resalta y la etiqueta 'IP: la dirección final' queda en el tramo largo.",
+      "resource": "proceso",
+      "intent": "Que la capa 2 lleva el pedazo solo al siguiente punto, con la dirección MAC, mientras la IP sigue apuntando al final.",
+      "metaphor": "Dos etiquetas: una para la oficina de correos de la esquina y otra para la ciudad de destino.",
+      "alternatives": [
+        "Un pase de un vecino a otro",
+        "Un viaje en dos tramos con dos boletos"
+      ],
+      "motion": "La segunda etiqueta se pega encima de la primera; el recorrido se dibuja de izquierda a derecha; el primer tramo se ilumina."
+    },
+    {
+      "id": "fisica",
+      "say": "Capa uno, física. Aquí la foto deja de ser foto: se vuelve ondas de radio, señales eléctricas en los cables y destellos de luz en una fibra bajo el océano. Unos y ceros cruzando el planeta.",
+      "see": "Un 1 en turquesa con 'CAPA · FÍSICA'; el cubo cae a la placa 1 y se deshace en partículas de luz. En 'ondas de radio' salen arcos de wifi desde la placa; en 'señales eléctricas' un pulso cuadrado recorre un cable; en 'destellos de luz' el corte de un cable submarino con su anatomía rotulada: fibras de vidrio, cobre y acero, y un destello que viaja por el centro. En 'unos y ceros' un panel con cuatro filas de binario que se escribe.",
+      "resource": "anatomia",
+      "intent": "Que en la capa 1 la foto ya es solo señal física: radio, electricidad y luz.",
+      "metaphor": "La foto se disuelve en luz que viaja por un cable.",
+      "alternatives": [
+        "Un telégrafo que pasa la foto a pulsos",
+        "Un río de unos y ceros"
+      ],
+      "motion": "El cubo estalla en partículas; los arcos de wifi se expanden; el pulso corre por el cable; el corte del cable gira un poco y el destello lo cruza; el binario se escribe en filas."
+    },
+    {
+      "id": "ruta",
+      "say": "En el camino, cada router lee la IP y decide por dónde mandarlo. Salto a salto, hasta Nueva York.",
+      "see": "Un mapa oscuro del Pacífico y Norteamérica, rotulado 'Ruta ilustrativa'. Seúl a la izquierda y Nueva York a la derecha. En 'cada router' aparecen nodos de router en el camino: Seúl, Busan, un cable bajo el Pacífico, Los Ángeles, Chicago y Nueva York; en 'lee la etiqueta' sobre cada nodo destella 'PARA 203.0.113.7'. En 'salto a salto' un pedazo viaja de nodo en nodo; en 'Nueva York' aparece arriba 'NUEVA YORK' enorme.",
+      "resource": "proceso",
+      "intent": "Que los routers del camino leen la IP y pasan el pedazo de uno en uno hasta el destino.",
+      "metaphor": "Un viaje con escalas donde cada aeropuerto mira el destino de la maleta.",
+      "alternatives": [
+        "Una carrera de relevos",
+        "Un tren con estaciones que cambia de vía"
+      ],
+      "motion": "El mapa entra con un zoom lento; los nodos aparecen en orden; el pedazo salta de nodo en nodo con un destello; 'NUEVA YORK' se sella al llegar."
+    },
+    {
+      "id": "encapsulamiento",
+      "say": "¿Lo notaste? Cada capa sumó su etiqueta: TCP, IP y MAC. Un paquete dentro de otro, dentro de otro. Eso es encapsulamiento.",
+      "see": "El avatar a la izquierda; a la derecha, cajas isométricas anidadas en azul: en el centro el bloque de la foto, que se mete en una caja 'TCP' en 'TCP', esa en otra 'IP' en 'IP' y esa en otra 'MAC' en 'MAC'. En 'encapsulamiento' el titular 'ENCAPSULAMIENTO' arriba.",
+      "resource": "anatomia",
+      "intent": "Que cada capa envuelve lo que recibe con su propia etiqueta.",
+      "metaphor": "Una muñeca rusa de paquetes.",
+      "alternatives": [
+        "Sobres dentro de sobres",
+        "Capas de una cebolla"
+      ],
+      "motion": "Cada caja se cierra alrededor de la anterior con un golpe, una por etiqueta; el titular se sella."
+    },
+    {
+      "id": "reversa",
+      "say": "En Nueva York, el teléfono de su novio hace todo al revés: las señales vuelven a ser datos, salen las etiquetas MAC, IP y TCP, los pedazos se ordenan, la foto se descifra y aparece el gato.",
+      "see": "Arriba 'NUEVA YORK' y debajo 'Las mismas siete capas, al revés'. La pila de siete placas, ahora del lado del novio, y el bloque sube por ella de la placa 1 a la 7. En 'etiquetas salen' tres chips se encienden: 'MAC fuera', 'IP fuera', 'TCP fuera'; en 'se ordenan' los cubos se juntan en la grilla; en 'se descifra' el chip 'AES-256 · abierto' y el candado se cae; en 'un gato' la foto del gato aparece nítida en la placa 7.",
+      "resource": "proceso",
+      "intent": "Que del otro lado se hace el mismo camino al revés hasta volver a la foto.",
+      "metaphor": "Desarmar la muñeca rusa hasta llegar a la foto.",
+      "alternatives": [
+        "Un video rebobinado",
+        "Abrir regalos envueltos uno dentro de otro"
+      ],
+      "motion": "El bloque sube placa por placa; cada chip se enciende al salir su etiqueta; los cubos se juntan; el candado cae; la foto se revela con un brillo."
+    },
+    {
+      "id": "diagnostico",
+      "say": "Y si la foto no llega, las capas te dicen dónde buscar. ¿Sin señal? Capa uno. ¿No llega al router? Capa dos. ¿Se perdió en el camino? Capa tres. ¿Faltan pedazos? Capa cuatro. ¿Error en la app? Más arriba.",
+      "see": "El avatar a la izquierda; a la derecha la pila de siete placas con un cartel arriba 'FOTO NO ENTREGADA'. Con cada pregunta, una placa se marca de abajo hacia arriba con su síntoma al lado: 1 'Sin señal', 2 'No llega al router', 3 'Perdida en el camino', 4 'Faltan pedazos', y en 'más arriba' las placas 5, 6 y 7 juntas con 'Error de la app'.",
+      "resource": "capas",
+      "intent": "Que las capas sirven como lista para revisar dónde falla una conexión.",
+      "metaphor": "Una lista de revisión, piso por piso.",
+      "alternatives": [
+        "Un médico revisando de los pies a la cabeza",
+        "Un plomero buscando la fuga tramo por tramo"
+      ],
+      "motion": "El cartel cae con un sello; cada placa se enciende en rojo y su síntoma entra al lado, con la voz; la placa anterior se apaga a gris."
+    },
+    {
+      "id": "tcpip",
+      "say": "Siendo honestos, el internet real no sigue las siete capas al pie de la letra: en la práctica se usa TCP/IP, que es más simple.",
+      "see": "El avatar a la izquierda; a la derecha dos etiquetas: 'OSI · 7 capas' y 'TCP/IP · 4 capas'. En 'TCP/IP' las siete placas se juntan en cuatro grupos rotulados: Aplicación (7, 6 y 5), Transporte (4), Internet (3) y Enlace (2 y 1).",
+      "resource": "comparacion",
+      "intent": "Que en la práctica se usa TCP/IP, que agrupa las siete capas en cuatro.",
+      "metaphor": "Siete pisos que se reagrupan en cuatro departamentos.",
+      "alternatives": [
+        "Un mapa detallado y uno simplificado",
+        "Una tabla de equivalencias"
+      ],
+      "motion": "Las placas se deslizan y se juntan en grupos; los rótulos de los grupos entran uno por uno."
+    },
+    {
+      "id": "cierre",
+      "say": "Pero OSI sigue siendo el mejor mapa del viaje: siete capas, siete trabajos, en un segundo, para que su novio vea la foto. Guárdalo para tu próxima entrevista, o mándaselo a quien esté preparando una.",
+      "see": "Arriba el titular '7 CAPAS · 7 TRABAJOS'. Abajo, dos pilas: la de Camila a la izquierda y la del novio a la derecha, unidas por un cable que baja de una y sube por la otra, y en 'vea la foto' la foto del gato se enciende arriba de la pila del novio. En 'un segundo' aparece '1 s' sobre el cable. En 'Guárdalo' entra abajo una tarjeta con los íconos de guardar y enviar y el texto 'Para tu próxima entrevista'.",
+      "resource": "comparacion",
+      "intent": "Que OSI es el mapa de todo el viaje, y que este video sirve para repasarlo antes de una entrevista.",
+      "metaphor": "Dos edificios iguales unidos por un cable, con la foto llegando arriba.",
+      "alternatives": [
+        "Un resumen en tabla de las siete capas",
+        "El mapa completo del viaje en una sola vista"
+      ],
+      "motion": "Las dos pilas suben juntas; el cable se dibuja de una a la otra; la foto se enciende arriba; la tarjeta del CTA sube con resorte y los íconos laten."
+    }
+  ],
+  "caption": "Mandas una foto y llega en un segundo. Parece magia.\n\nEn ese segundo, la foto pasa por las 7 capas del modelo OSI:\n\n7. Aplicación: la app y sus protocolos, como HTTP y DNS.\n6. Presentación: se comprime y se cifra.\n5. Sesión: tu teléfono y el servidor abren una conversación.\n4. Transporte: la foto viaja en pedazos numerados. Si se pierde uno, TCP lo pide de nuevo; UDP lo salta.\n3. Red: cada pedazo lleva la IP de destino.\n2. Enlace de datos: la dirección MAC lo lleva al siguiente punto, como tu router.\n1. Física: radio, electricidad y luz.\n\nCada capa suma su etiqueta y del otro lado se quitan al revés. Por eso, cuando algo no llega, revisas capa por capa. En la práctica se usa TCP/IP, que es más simple. Igual, OSI sigue siendo el mejor mapa.\n\nGuárdalo para tu próxima entrevista técnica, o mándaselo a quien esté preparando una.\n\n#redes #modeloOSI #programacion #entrevistatecnica #desarrolladores",
+  "art": {
+    "direction": "capa-por-capa",
+    "dealt": [
+      "capa-por-capa"
+    ],
+    "reason": "Réplica parecida: no corre la baraja y se toma la dirección más cercana a Rick. Su video entero es una pila isométrica de siete placas que se encienden una por una, con el número de la capa enorme y paneles de datos debajo.",
+    "borrowed": [
+      "titular-gigante",
+      "terminal"
+    ],
+    "palette": {
+      "bg": "#070A14",
+      "ink": "#F2F4FA",
+      "accent": "#8B85FF",
+      "accentInk": "#070A14",
+      "surface": "#121628",
+      "muted": "#8890A8"
+    },
+    "fonts": {
+      "display": "geist",
+      "text": "geist"
+    },
+    "anchor": {
+      "kind": "icono",
+      "ref": "layers",
+      "source": "Lucide (ISC); la pila isométrica de siete placas dibujada en código"
+    },
+    "tab": "modelo-osi.md",
+    "cierre": {
+      "tratamiento": "gesto-en-el-recurso",
+      "gesto": "guardar",
+      "porque": "El cierre es el viaje completo, dos pilas unidas por un cable: los gestos de guardar y enviar van en una tarjeta debajo, con 'Para tu próxima entrevista'."
+    }
+  },
+  "gateA": {
+    "approved": true,
+    "date": "2026-11-17",
+    "notes": "Ronda de preguntas con AskUserQuestion. Pedido inicial: \"Quiero copiar ese video con nuestro branding y avatar. Sin perder la claridad. el CTA debe ser una recomendacion a guardar o compartir el video para la proxima vez que tengas una entrevista o algo así\". Historia: \"Camila le manda una foto de Seul (Corea Sur) a New York a su novio\". Isométrico: \"Isométrica en código (Recomendada)\". Gancho y CTA: \"Gancho como el original (Recomendada)\". Foto del gato: \"Generada con agy (Recomendada)\"."
+  },
+  "gateB": {
+    "approved": true,
+    "date": "2026-11-17",
+    "video": "210235f35ff63d551b7d0e9c06f691dfb5c14671595823148677cd277e7646b6",
+    "notes": "Jeremy: \"aprobada, pero no la publiques\" (antes había dicho \"Todavía no\"). El video está aprobado, pero no se publica hasta que él lo pida."
+  },
+  "visualFrozen": {
+    "hash": "6d5fcea212122069",
+    "date": "2026-11-17"
+  }
+}

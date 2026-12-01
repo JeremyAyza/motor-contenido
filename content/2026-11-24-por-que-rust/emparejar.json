@@ -1,0 +1,66 @@
+{
+  "hash": "40fbae611f7e1b84",
+  "date": "2026-11-24",
+  "escenas": [
+    {
+      "escena": "gancho",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "bajo-nivel",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "puntero-colgado",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "otros-fallos",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "garbage-collector",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "ownership",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "borrowing",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "concurrencia",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "curva-aprendizaje",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "escala-moderna",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "industria-cli",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "cierre",
+      "veredicto": "nueva",
+      "candidatas": []
+    }
+  ]
+}

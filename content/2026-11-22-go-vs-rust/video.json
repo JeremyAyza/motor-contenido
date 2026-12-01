@@ -242,9 +242,10 @@
     "notes": "Ronda de preguntas con AskUserQuestion. Pedido inicial: \"Quiero copiar ese video con nuestro branding y avatar. Espero poder alcanzar el mismo arte visual sin complicarnos tantos. Espero no perder la claridad. Dame una sugerencia de CTA para disparar más el reel: debe generar debate, polémica o más comentarios.\" Si hace falta una imagen con IA, con su suscripción de Antigravity (agy -p). CTA: \"Team Go o Team Rust (Recommended)\". Detalle visual: \"Mismo mundo, menos piezas (Recommended)\". Cifras de benchmark: \"Se quedan, rotuladas (Recommended)\". Postura: \"Neutral, el CTA provoca (Recommended)\"."
   },
   "gateB": {
-    "approved": false,
-    "date": "2026-11-22",
-    "notes": "Jeremy: \"todavía no, commit y guarda\". No se publica hasta que lo pida. Video revisado: sha256 9e16511b8b569c11867c3d48177bcd8e21692a3188d9fe4841de11a990999865."
+    "approved": true,
+    "date": "2026-11-23",
+    "video": "9e16511b8b569c11867c3d48177bcd8e21692a3188d9fe4841de11a990999865",
+    "notes": "Jeremy: \"publicva el penultimo video\". Aprobado y orden directa de publicar."
   },
   "visualFrozen": {
     "hash": "8324b48dfda521d9",

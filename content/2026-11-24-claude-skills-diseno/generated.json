@@ -1,0 +1,12 @@
+[
+  {
+    "file": "audio/bed.mp3",
+    "kind": "music",
+    "provider": "gemini",
+    "model": "lyria-3-clip-preview",
+    "prompt": "Minimal crisp modern lo-fi tech beat, clean soft muted pluck synth and light shaker percussion, steady 105 bpm, bright studio background instrumental without vocals",
+    "references": [],
+    "sha256": "d610d73d0a1cf7ef17dab75e938bba4f9e20cba02a8a670c442e73125ffb387b",
+    "createdAt": "2026-11-25T01:14:20.666Z"
+  }
+]

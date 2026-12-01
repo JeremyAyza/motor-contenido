@@ -1,0 +1,12 @@
+[
+  {
+    "file": "audio/bed.mp3",
+    "kind": "music",
+    "provider": "gemini",
+    "model": "lyria-3-clip-preview",
+    "prompt": "Minimalist modern dark tech electronic instrumental beat, 114 BPM, clean sub bass pulse, subtle crisp hi-hats and warm ambient synth pad, energetic yet understated background bed for a voiceover tech tutorial, no vocals, no lyrics",
+    "references": [],
+    "sha256": "c6a33d861c0d4c6c6c0248490cc286a61ab796005e858994b4d7d386e313ec0f",
+    "createdAt": "2026-11-25T04:11:28.535Z"
+  }
+]

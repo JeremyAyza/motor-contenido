@@ -229,10 +229,10 @@
     "notes": "Ronda de preguntas con AskUserQuestion. Pedido inicial: \"Quiero copiar ese video con nuestro branding y avatar. Espero poder alcanzar el mismo arte visual sin complicarnos tantos. Espero no perder la claridad. Dame una sugerencia de CTA para disparar más el reel: debe generar debate, polémica o más comentarios.\" Si hace falta una imagen con IA, con su suscripción de Antigravity (agy -p). Ejemplos: \"Al duki u otros referentes del trapa argetino\" (búsqueda de Goteo de Duki; sesión de Bizarrap a medianoche). Portadas: \"Generadas con IA (Recomendado)\". CTA: \"¿Un solo dev podría?\"."
   },
   "gateB": {
-    "approved": false,
+    "approved": true,
     "date": "2026-11-24",
     "video": "6852c4761b2feeb30cc74d13711390b4c64fbb23181314ffdefbb25b38626306",
-    "notes": "Jeremy: \"no publicar, commit y push\"."
+    "notes": "Publicado manualmente por Jeremy en Instagram."
   },
   "visualFrozen": {
     "hash": "d252c93928bd44a6",

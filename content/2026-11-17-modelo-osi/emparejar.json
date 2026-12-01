@@ -1,0 +1,86 @@
+{
+  "hash": "6d5fcea212122069",
+  "date": "2026-11-17",
+  "escenas": [
+    {
+      "escena": "gancho",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "segundo",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "capas",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "aplicacion",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "presentacion",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "sesion",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "transporte",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "red",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "enlace",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "fisica",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "ruta",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "encapsulamiento",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "reversa",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "diagnostico",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "tcpip",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "cierre",
+      "veredicto": "nueva",
+      "candidatas": []
+    }
+  ]
+}

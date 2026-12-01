@@ -1,0 +1,36 @@
+{
+  "hash": "f403b946674b7afd",
+  "date": "2026-11-24",
+  "escenas": [
+    {
+      "escena": "gancho",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "skills-diseno",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "taste-skill",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "figma-playwright",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "flujo-completo",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "cierre",
+      "veredicto": "nueva",
+      "candidatas": []
+    }
+  ]
+}

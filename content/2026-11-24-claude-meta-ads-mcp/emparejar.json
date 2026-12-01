@@ -1,0 +1,51 @@
+{
+  "hash": "3799e3b317bbf762",
+  "date": "2026-11-24",
+  "escenas": [
+    {
+      "escena": "absorbe",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "conecta",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "capacidades",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "velocidad",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "buscar",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "configurar",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "tendencias",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "higgsfield",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "cierre",
+      "veredicto": "nueva",
+      "candidatas": []
+    }
+  ]
+}

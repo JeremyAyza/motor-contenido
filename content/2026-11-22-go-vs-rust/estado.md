@@ -4,7 +4,7 @@ Réplica para @jacket.dev del Reel de @rick.theengineer que compara Go y Rust (1
 
 ## Fase
 
-**Terminado, sin publicar.** Puerta B (2026-11-22): Jeremy dijo "todavía no, commit y guarda"; `gateB` anotada con `approved: false`. `out/video.mp4`, 2:15 (135,1 s, un 1,4 % bajo el `target`), con la voz de Rada a `tempo` 1,26. sha256 `9e16511b8b569c11867c3d48177bcd8e21692a3188d9fe4841de11a990999865`. Ya se usaron los dos renders completos.
+**Publicado.** Subido manualmente por Jeremy el 2026-11-26. Registrado en el publisher como `2026-11-22-go-vs-rust-reel` (manual). Puerta B anotada en `video.json` (`approved: true`). `out/video.mp4`, 2:15 (135,1 s), sha256 `9e16511b8b569c11867c3d48177bcd8e21692a3188d9fe4841de11a990999865`.
 
 Aviso del inspector que queda, defendido:
 - "Imagen quieta 3,0 s desde 5,0 s" (gancho): en ese tramo se dibujan las líneas punteadas de cada empresa a su lenguaje (5,1 a 5,7 s) y laten los dos logos en "lenguajes" (7,8 s); son trazos finos que el inspector no cuenta como cambio.

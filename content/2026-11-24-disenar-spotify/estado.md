@@ -4,7 +4,7 @@ Réplica para @jacket.dev del Reel de @rick.theengineer "Let's design Spotify" (
 
 ## Fase
 
-**Terminado, sin publicar.** Puerta B (2026-11-24): Jeremy dijo "no publicar, commit y push"; `gateB` anotada con `approved: false` y el sha256 del video. Commiteado y subido sin `out/`: el video y los cuadros del referente quedan solo en esta máquina. `out/video.mp4`, 174,9 s (`target` 174), sha256 `6852c4761b2feeb30cc74d13711390b4c64fbb23181314ffdefbb25b38626306`, sin errores ni avisos del inspector. Voz de Rada a `tempo` 1,26 (174,3 s) más 0,6 s de `hold` en medianoche y 2 s en el cierre. `out/renders.json` cuenta 4 renders completos: los 2 primeros fallaron por el puerto (abajo), el 3.º fue para el crítico y el 4.º es el final, los dos con `--forzar` autorizado por Jeremy.
+**Publicado manualmente en Instagram.** Subido por Jeremy el 2026-11-24. Registrado en `publications.jsonl` como `2026-11-24-disenar-spotify-reel` (manual). Puerta B anotada con `approved: true` y sha256 `6852c4761b2feeb30cc74d13711390b4c64fbb23181314ffdefbb25b38626306`.
 
 ## Crítico ciego (ronda 1, sobre el render 3)
 

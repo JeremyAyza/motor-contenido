@@ -1,0 +1,71 @@
+{
+  "hash": "41554d051690b17b",
+  "date": "2026-11-17",
+  "escenas": [
+    {
+      "escena": "gancho",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "versiones",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "origen",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "kernel",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "distros",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "archivos",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "terminal",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "permisos",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "procesos",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "paquetes",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "servidores",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "modelo",
+      "veredicto": "nueva",
+      "candidatas": []
+    },
+    {
+      "escena": "cierre",
+      "veredicto": "nueva",
+      "candidatas": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "file": "audio/bed.mp3",
+    "kind": "music",
+    "provider": "gemini",
+    "model": "lyria-3-clip-preview",
+    "prompt": "Minimal dark tech lab ambient synth pulse, subtle low bass, clean steady background bed for voiceover, no vocals",
+    "references": [],
+    "sha256": "621ccd4013e2e46f4710599a91f20fb5c0c81ef8addc3cd65772fcc56b7e3148",
+    "createdAt": "2026-11-24T22:58:31.498Z"
+  }
+]

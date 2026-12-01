@@ -9,7 +9,7 @@
   },
   "voice": {
     "provider": "elevenlabs",
-    "voiceId": "cjVigY5qzO86Huf0OWal",
+    "voiceId": "HJmys3t5KLr6DUWl0kSe",
     "style": null,
     "settings": {
       "stability": 0.5,

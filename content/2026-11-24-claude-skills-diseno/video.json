@@ -1,0 +1,164 @@
+{
+  "$schema": "../../schemas/video.schema.json",
+  "format": "corto",
+  "topic": "Tres piezas para que Claude Code haga diseño web profesional",
+  "world": "Estudio editorial claro donde ventanas de Claude Code, un comparador Antes/Después, capturas web y un navegador de prueba se alternan mientras el avatar entra por momentos en el tercio inferior",
+  "meter": {
+    "label": "Piezas del setup",
+    "from": "0/3",
+    "to": "3/3"
+  },
+  "cover": {
+    "scene": "gancho",
+    "at": 1.8
+  },
+  "target": 42.5,
+  "hooks": [
+    {
+      "said": "No pidas tu web a Claude sin setup.",
+      "onScreen": "Webs en Claude: 3 piezas",
+      "formula": 2
+    },
+    {
+      "said": "Deja de pedir webs a Claude sin setup.",
+      "onScreen": "Deja de usar Claude pelado",
+      "formula": 2
+    },
+    {
+      "said": "Si tus webs con Claude se ven iguales, agrega esto.",
+      "onScreen": "Webs con Claude: cero genéricas",
+      "formula": 10
+    }
+  ],
+  "scenes": [
+    {
+      "id": "gancho",
+      "say": "No pidas tu web a Claude sin setup. Estas tres piezas cambian todo el acabado.",
+      "see": "Botón Design con cursor apuntando y el avatar en el tercio inferior, seguido de una tarjeta de navegador rotulada Ejemplo ilustrativo cambiando de azul a terracota cálido y tres fichas numeradas 1, 2 y 3.",
+      "resource": "captura-anotada",
+      "intent": "Mostrar en dos segundos la brecha entre un botón crudo y una web terminada con identidad visual.",
+      "metaphor": "Botón sin estilo que se transforma en una portada web completa al elegir el tema.",
+      "alternatives": [
+        "Comparar dos páginas lado a lado desde el cuadro 1",
+        "Abrir directo en una terminal con código CSS"
+      ],
+      "motion": "El cursor hace clic en Design en el cuadro 1, la ventana web crece al centro y cambia de paleta, luego entran las fichas 1, 2 y 3."
+    },
+    {
+      "id": "skills-diseno",
+      "say": "Primero. Carga las skills de Emil Kowalski e Impeccable. Le dan reglas claras de tipografía y animación al CSS. Adiós plantillas moradas.",
+      "see": "Numeral 1 grande con tarjeta de skill y entrada breve del avatar abajo, terminal de Claude Code ejecutando /web-animation-design de Emil Kowalski, comparador diagonal Antes con degradado morado frente a Después con diseño limpio de Impeccable y captura real de la web de Impeccable.",
+      "resource": "comparacion",
+      "intent": "Probar visualmente cómo las reglas de animación y diseño eliminan la estética genérica de IA.",
+      "metaphor": "Barrido diagonal Antes/Después que limpia una tarjeta genérica morada y revela tipografía y espacio reales.",
+      "alternatives": [
+        "Listar las reglas CSS en texto plano",
+        "Mostrar solo una tabla comparativa sin ejemplo visual"
+      ],
+      "motion": "Entra el numeral 1 con pop, baja la terminal escribiendo el comando, la línea diagonal barre de Antes a Después y aparece la captura de Impeccable."
+    },
+    {
+      "id": "taste-skill",
+      "say": "Segundo. Instala Taste Skill desde tu terminal. Suma referencias curadas y mejora el criterio de Claude.",
+      "see": "Numeral 2 con entrada breve del avatar en el tercio inferior, captura real de la web oficial de Taste Skill destacando npx skills add Leonxlnx/taste-skill y una galería de tres sitios curados desplazándose con cursor.",
+      "resource": "captura-anotada",
+      "intent": "Enseñar que el agente necesita referencias reales para decidir composición y tono.",
+      "metaphor": "Muro curado de referencias visuales conectado al comando de instalación.",
+      "alternatives": [
+        "Mostrar solo el archivo SKILL.md en el editor",
+        "Dibujar nodos abstractos de paletas"
+      ],
+      "motion": "Salta el numeral 2, la ventana de Taste Skill hace zoom al comando copiado y las tarjetas curadas se deslizan horizontalmente."
+    },
+    {
+      "id": "figma-playwright",
+      "say": "Tercero. Conecta Figma MCP con Playwright. Con Figma lee diseños reales del archivo. Playwright prueba tu HTML en Chrome y saca capturas.",
+      "see": "Numeral 3 con aparición rápida del avatar, dos píldoras oscuras seleccionadas por el cursor (claude plugin install figma@claude-plugins-official y claude mcp add playwright npx @playwright/mcp@latest), terminal conectada a Figma MCP y ventana de navegador probando un formulario de checkout ilustrativo con cursor automatizado y recuadro de captura final.",
+      "resource": "proceso",
+      "intent": "Cerrar el ciclo completo entre diseño de origen, código y verificación visual en navegador real.",
+      "metaphor": "Puente en tres paradas: comando de conexión, Figma enviando tokens al código y navegador validando el flujo.",
+      "alternatives": [
+        "Mostrar solo un diagrama de cajas sin interfaz real",
+        "Enseñar únicamente el archivo JSON de configuración MCP"
+      ],
+      "motion": "El cursor selecciona ambos comandos, entra la terminal conectada a Figma y el navegador completa los campos del checkout antes de congelar la captura."
+    },
+    {
+      "id": "flujo-completo",
+      "say": "Funciona así. Tú describes la interfaz que buscas. Claude ajusta el diseño mientras Playwright lo prueba en vivo.",
+      "see": "Terminal de figma-remote-mcp reflejando un ajuste de paleta en vivo seguida de cortes rápidos entre la web final y el panel de prueba.",
+      "resource": "artefacto",
+      "intent": "Demostrar que los tres bloques trabajan juntos como un flujo continuo y no como pasos sueltos.",
+      "metaphor": "Cambio de color en Figma reflejado al instante en el código y en la vista previa.",
+      "alternatives": [
+        "Repetir las tres pantallas en miniatura",
+        "Cerrar directo tras la captura de checkout"
+      ],
+      "motion": "Corte rítmico entre terminal actualizada, vista previa web y validación del estado final."
+    },
+    {
+      "id": "cierre",
+      "say": "Comenta DISEÑO. Te paso el setup completo de los comandos.",
+      "see": "Tarjeta resumen capturable con las 3 piezas del setup completas (3/3 en el medidor), el avatar de Jeremy entrando en el tercio inferior y el sello DISEÑO en el acento.",
+      "resource": "capas",
+      "intent": "Dejar una chuleta visual guardable con las 3 piezas y disparar comentarios con la palabra clave.",
+      "metaphor": "Pila completa de 3 bloques sellada con la palabra DISEÑO.",
+      "alternatives": [
+        "Solo el avatar sin resumen en pantalla",
+        "Repetir los comandos completos en letra chica"
+      ],
+      "motion": "Los 3 bloques se ordenan en la parte superior, entra el avatar abajo y cae el sello DISEÑO con rebote."
+    }
+  ],
+  "caption": "Claude repite siempre la misma web morada cuando trabajas con el prompt pelado.\nEste setup cambia eso.\n\n1. Skills de diseño: Emil Kowalski (/web-animation-design) e Impeccable para fijar tipografía y animación sin plantillas.\n2. Taste Skill: referencias curadas con npx skills add Leonxlnx/taste-skill para mejorar el criterio visual.\n3. Figma MCP y Playwright: lectura directa de tus diseños en Figma y pruebas automáticas en navegador real.\n\nCuatro comandos.\nCero diseño genérico.\nComenta DISEÑO y te paso el setup de los comandos.\n\n#claudecode #desarrolloweb #disenoui #ia #programacion",
+  "art": {
+    "direction": "captura-anotada",
+    "dealt": [
+      "captura-anotada",
+      "terminal",
+      "antes-despues"
+    ],
+    "reason": "Réplica parecida del referente: fondo claro de estudio con ventanas macOS reales, comparador Antes/Después y capturas reales de Taste e Impeccable, sumando el acento terracota de @jacket.dev y el avatar por momentos en el tercio inferior.",
+    "borrowed": [
+      "terminal",
+      "antes-despues",
+      "personaje"
+    ],
+    "palette": {
+      "bg": "#F2F2EE",
+      "ink": "#141413",
+      "accent": "#B8400E",
+      "accentInk": "#FFFFFF",
+      "surface": "#FFFFFF",
+      "muted": "#5A5854"
+    },
+    "fonts": {
+      "display": "archivo",
+      "text": "geist",
+      "notes": "caveat"
+    },
+    "anchor": {
+      "kind": "logo",
+      "ref": "claudecode",
+      "source": "Simple Icons (marca registrada de Anthropic, uso nominativo)"
+    },
+    "tab": "claude-diseno.md",
+    "cierre": {
+      "tratamiento": "sello",
+      "gesto": "comentar",
+      "porque": "El sello DISEÑO cae sobre la tarjeta resumen de los tres pilares mientras el avatar cierra en el tercio inferior."
+    }
+  },
+  "gateA": {
+    "approved": true,
+    "date": "2026-11-24",
+    "notes": "Puerta A aprobada por Jeremy: 1) Mantener Claude Code y exactamente esas herramientas y comandos (Emil Kowalski, Impeccable, Taste Skill, Figma MCP y Playwright). 2) Combinar código limpio en Remotion (terminales, comparador Antes/Después, cursores y formulario de checkout) con capturas reales vía Playwright de Taste/Impeccable y mockups propios rotulados si son ilustrativos. 3) Avatar por momentos en el tercio inferior (máximo 1/3 de alto sobre los subtítulos) solo en el gancho, las transiciones clave y el cierre, desapareciendo en terminales, capturas y comparador. 4) CTA: 'Comenta DISEÑO y te paso el setup de los comandos'."
+  },
+  "gateB": {
+    "approved": false
+  },
+  "visualFrozen": {
+    "hash": "f403b946674b7afd",
+    "date": "2026-11-24"
+  }
+}
